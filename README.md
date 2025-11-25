@@ -10,7 +10,7 @@
 LaViCon is a modular system that lets indoor robots understand natural language commands like "go to the chair" or "navigate between the two tables." Instead of using massive AI models that need tons of training data, we built a lightweight, interpretable system that breaks the task into clear components.
 
 Key Results:
-- 87.5% task success rate across 20 navigation tasks
+- 87% task success rate across 20 navigation tasks
 - 81% robustness to different ways of phrasing commands
 - Real-time performance on commodity hardware
 
